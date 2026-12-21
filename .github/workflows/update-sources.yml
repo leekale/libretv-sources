@@ -1,0 +1,73 @@
+name: update-sources
+
+on:
+  # 手动触发（仓库 Actions 页 → update-sources → Run workflow）
+  workflow_dispatch:
+  # 定时刷新：每 6 小时一次
+  schedule:
+    - cron: '17 */6 * * *'
+  # 改动源清单或脚本时自动跑一遍
+  push:
+    paths:
+      - 'sources.txt'
+      - 'build_sources.py'
+      - '.github/workflows/update-sources.yml'
+
+# 允许 workflow 把结果提交回仓库（需在 Settings → Actions → General
+# 把 Workflow permissions 设为 Read and write permissions）
+permissions:
+  contents: write
+
+concurrency:
+  group: update-sources
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: 检查源并生成订阅文件
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: 拉取仓库
+        uses: actions/checkout@v4
+
+      - name: 准备 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: 执行源检查
+        env:
+          # 可选：逗号分隔的上游订阅地址，会自动合并去重
+          UPSTREAM_LISTS: ${{ vars.UPSTREAM_LISTS }}
+        run: python build_sources.py --timeout 8 --concurrency 12
+
+      - name: 提交生成结果
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add output
+          if git diff --staged --quiet; then
+            echo "没有变化，无需提交"
+          else
+            git commit -m "chore: 更新源清单 $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push
+          fi
+
+      - name: 写入运行摘要
+        if: always()
+        run: |
+          if [ -f output/report.md ]; then
+            cat output/report.md >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "未生成报告，请查看上一步日志。" >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: 上传报告附件
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: sources-report
+          path: output/
+          if-no-files-found: warn
