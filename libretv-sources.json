@@ -1,0 +1,293 @@
+{
+  "name": "LibreTV 源清单（自建自动更新）",
+  "version": "2026.12.21",
+  "exportedAt": "2026-12-21",
+  "sources": [
+    {
+      "name": "最大资源",
+      "url": "https://api.zuidapi.com/api.php/provide/vod"
+    },
+    {
+      "name": "155资源",
+      "url": "https://155api.com/api.php/provide/vod"
+    },
+    {
+      "name": "艾旦",
+      "url": "https://www.lovedan.net/api.php/provide/vod"
+    },
+    {
+      "name": "非凡资源",
+      "url": "https://api.ffzyapi.com/api.php/provide/vod"
+    },
+    {
+      "name": "光速资源",
+      "url": "https://api.guangsuapi.com/api.php/provide/vod"
+    },
+    {
+      "name": "红牛资源",
+      "url": "https://www.hongniuzy2.com/api.php/provide/vod"
+    },
+    {
+      "name": "豪华资源",
+      "url": "https://hhzyapi.com/api.php/provide/vod"
+    },
+    {
+      "name": "金鹰",
+      "url": "https://jyzyapi.com/api.php/provide/vod"
+    },
+    {
+      "name": "蕃茄资源",
+      "url": "https://fqzy.me/api.php/provide/vod"
+    },
+    {
+      "name": "优质资源",
+      "url": "https://api.yyzy-tv.vip/inc/apijson.php"
+    },
+    {
+      "name": "玉兔资源",
+      "url": "https://apiyutu.com/api.php/provide/vod"
+    },
+    {
+      "name": "lsb资源",
+      "url": "https://apilsbzy1.com/api.php/provide/vod"
+    },
+    {
+      "name": "360资源",
+      "url": "https://360zy.com/api.php/provide/vod"
+    },
+    {
+      "name": "U酷88",
+      "url": "https://api.ukuapi88.com/api.php/provide/vod"
+    },
+    {
+      "name": "百度资源",
+      "url": "https://api.apibdzy.com/api.php/provide/vod"
+    },
+    {
+      "name": "秒播资源",
+      "url": "https://api.zeqaht.com/api.php/provide/vod"
+    },
+    {
+      "name": "滴滴资源",
+      "url": "https://api.ddapi.cc/api.php/provide/vod"
+    },
+    {
+      "name": "cms_bfzy2",
+      "url": "https://bfzy2.tv/api.php/provide/vod"
+    },
+    {
+      "name": "itv_04",
+      "url": "https://lzizy8.com/api.php/provide/vod"
+    },
+    {
+      "name": "cms_wujin",
+      "url": "https://api.wujinapi.com/api.php/provide/vod"
+    },
+    {
+      "name": "zuidame",
+      "url": "http://zuidazy.me/api.php/provide/vod"
+    },
+    {
+      "name": "itv_09",
+      "url": "https://dd.jzcbed.xyz/api.php/provide/vod"
+    },
+    {
+      "name": "itv_10",
+      "url": "https://hong.hgyx.vip/api.php/provide/vod"
+    },
+    {
+      "name": "itv_07",
+      "url": "https://api.changzhang.tv/api.php/provide/vod"
+    },
+    {
+      "name": "虎牙",
+      "url": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8"
+    },
+    {
+      "name": "金鹰资源",
+      "url": "https://jyzyapi.com/provide/vod/from/jinyingm3u8/at/json"
+    },
+    {
+      "name": "cms_jinying",
+      "url": "https://jyzyapi.com/provide/vod"
+    },
+    {
+      "name": "itv_02",
+      "url": "https://huyazy.net/api.php/provide/vod"
+    },
+    {
+      "name": "itv_06",
+      "url": "http://www.jisuziyuan.com/api.php/provide/vod"
+    },
+    {
+      "name": "csp_xml_光速",
+      "url": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8"
+    },
+    {
+      "name": "cms_subo",
+      "url": "https://subocj.com/api.php/provide/vod"
+    },
+    {
+      "name": "hongniu3",
+      "url": "https://www.hongniuzy3.com/api.php/provide/vod"
+    },
+    {
+      "name": "itv_05",
+      "url": "http://caiji.jjzyapi.com/api.php/provide/vod"
+    },
+    {
+      "name": "itv_08",
+      "url": "http://dyttzy5.tv/api.php/provide/vod"
+    },
+    {
+      "name": "360资源",
+      "url": "https://360zy.com/api.php/seaxml/vod"
+    },
+    {
+      "name": "魔都资源",
+      "url": "https://www.mdzyapi.com/api.php/provide/vod"
+    },
+    {
+      "name": "itv_03",
+      "url": "https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8"
+    }
+  ],
+  "liveSources": [
+    {
+      "name": "聚合直播（每日自动更新）",
+      "url": "https://cdn.jsdelivr.net/gh/leekale/libretv-sources@main/live/merged.m3u",
+      "epg": "http://epg.51zmt.top:8000/e.xml.gz"
+    },
+    {
+      "name": "suxuang myIPTV",
+      "url": "https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u",
+      "epg": "http://epg.51zmt.top:8000/e.xml.gz"
+    },
+    {
+      "name": "裤佬直播",
+      "url": "https://iptv.445569.xyz/live.m3u",
+      "epg": "http://epg.51zmt.top:8000/e.xml.gz"
+    },
+    {
+      "name": "Kimentanm aptv",
+      "url": "https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+      "epg": "http://epg.51zmt.top:8000/e.xml.gz"
+    },
+    {
+      "name": "mzky checklist",
+      "url": "https://raw.githubusercontent.com/mzky/checklist/refs/heads/master/itvlist.m3u",
+      "epg": "http://epg.51zmt.top:8000/e.xml.gz"
+    },
+    {
+      "name": "YanG 集合",
+      "url": "https://iptv.yang-1989.xyz/playlist.m3u",
+      "epg": "http://epg.51zmt.top:8000/e.xml.gz"
+    },
+    {
+      "name": "虎牙一起看",
+      "url": "https://cdn.jsdelivr.net/gh/Kimentanm/aptv@refs/heads/master/m3u/yqk.m3u"
+    },
+    {
+      "name": "广播电台",
+      "url": "https://cdn.jsdelivr.net/gh/Kimentanm/aptv@master/m3u/radio.m3u"
+    },
+    {
+      "name": "iptv-org 中国",
+      "url": "https://iptv-org.github.io/iptv/countries/cn.m3u",
+      "epg": "http://epg.51zmt.top:8000/e.xml.gz"
+    },
+    {
+      "name": "iptv-org 中文",
+      "url": "https://iptv-org.github.io/iptv/languages/zho.m3u",
+      "epg": "http://epg.51zmt.top:8000/e.xml.gz"
+    },
+    {
+      "name": "iptv-org 美国",
+      "url": "https://iptv-org.github.io/iptv/countries/us.m3u"
+    },
+    {
+      "name": "iptv-org 日本",
+      "url": "https://iptv-org.github.io/iptv/countries/jp.m3u"
+    },
+    {
+      "name": "iptv-org 韩国",
+      "url": "https://iptv-org.github.io/iptv/countries/kr.m3u"
+    },
+    {
+      "name": "iptv-org 香港",
+      "url": "https://iptv-org.github.io/iptv/countries/hk.m3u"
+    },
+    {
+      "name": "iptv-org 台湾",
+      "url": "https://iptv-org.github.io/iptv/countries/tw.m3u"
+    },
+    {
+      "name": "iptv-org 德国",
+      "url": "https://iptv-org.github.io/iptv/countries/de.m3u"
+    },
+    {
+      "name": "iptv-org 法国",
+      "url": "https://iptv-org.github.io/iptv/countries/fr.m3u"
+    },
+    {
+      "name": "iptv-org 加拿大",
+      "url": "https://iptv-org.github.io/iptv/countries/ca.m3u"
+    },
+    {
+      "name": "iptv-org 澳大利亚",
+      "url": "https://iptv-org.github.io/iptv/countries/au.m3u"
+    },
+    {
+      "name": "iptv-org 俄罗斯",
+      "url": "https://iptv-org.github.io/iptv/countries/ru.m3u"
+    },
+    {
+      "name": "裤佬 Twitch",
+      "url": "https://twitch.445569.xyz/live.m3u"
+    },
+    {
+      "name": "裤佬 TikTok",
+      "url": "https://tiktok.445569.xyz/live.m3u"
+    },
+    {
+      "name": "斗鱼一起看",
+      "url": "https://sub.ottiptv.cc/douyuyqk.m3u",
+      "epg": "http://epg.51zmt.top:8000/e.xml.gz"
+    },
+    {
+      "name": "B站直播",
+      "url": "https://sub.ottiptv.cc/bililive.m3u",
+      "epg": "http://epg.51zmt.top:8000/e.xml.gz"
+    },
+    {
+      "name": "YY轮播",
+      "url": "https://sub.ottiptv.cc/yylunbo.m3u",
+      "epg": "http://epg.51zmt.top:8000/e.xml.gz"
+    },
+    {
+      "name": "咪咕TV",
+      "url": "https://eastscreen.tv/iptvlist.php?token=N1pcBwAGHwkCAx8OTFhABgEFAA",
+      "epg": "http://epg.51zmt.top:8000/e.xml.gz"
+    },
+    {
+      "name": "综合直播1线",
+      "url": "http://193.123.86.190:14888/TV/iptv.php",
+      "epg": "http://epg.51zmt.top:8000/e.xml.gz"
+    },
+    {
+      "name": "PPV体育",
+      "url": "https://jsnzkpg4.pages.dev/https://www.korice.eu.org/ppv_m3u.php",
+      "epg": "http://epg.51zmt.top:8000/e.xml.gz"
+    },
+    {
+      "name": "世界杯",
+      "url": "https://ztha.top/TVBox/lib/fwc.m3u",
+      "epg": "http://epg.51zmt.top:8000/e.xml.gz"
+    },
+    {
+      "name": "Guovin",
+      "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
+      "epg": "http://epg.51zmt.top:8000/e.xml.gz"
+    }
+  ]
+}
