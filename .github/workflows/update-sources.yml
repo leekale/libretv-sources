@@ -49,21 +49,24 @@ jobs:
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add output
-          if git diff --staged --quiet; then
-            echo "没有变化，无需提交"
-            exit 0
-          fi
-          git commit -m "chore: 更新源清单 $(date -u +%Y-%m-%dT%H:%MZ)"
-          # 远端可能已被其他提交推进，先 rebase 再重试推送
-          for i in 1 2 3 4 5; do
-            if git push; then
-              echo "推送成功（第 $i 次）"
+          for i in 1 2 3; do
+            git add -A output
+            if git diff --staged --quiet; then
+              echo "没有变化，无需提交"
               exit 0
             fi
-            echo "推送被拒，第 $i 次重试：同步远端后重新推送"
-            git pull --rebase --autostash origin main || true
-            sleep 3
+            git commit -m "chore: 更新源清单 $(date -u +%Y-%m-%dT%H:%MZ)"
+            if git push; then
+              echo "推送成功（第 $i 次尝试）"
+              exit 0
+            fi
+            # 远端被推进：丢弃本地提交，对齐远端后重新生成，避免文件冲突
+            echo "推送被拒，第 $i 次重试：对齐远端并重新生成"
+            git rebase --abort 2>/dev/null || true
+            git fetch origin main
+            git reset --hard origin/main
+            python build_sources.py --timeout 8 --concurrency 12
+            sleep 5
           done
           echo "推送多次失败，放弃本次提交" >&2
           exit 1
