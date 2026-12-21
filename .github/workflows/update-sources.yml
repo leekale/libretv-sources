@@ -31,6 +31,8 @@ jobs:
     steps:
       - name: 拉取仓库
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: 准备 Python
         uses: actions/setup-python@v5
@@ -50,10 +52,21 @@ jobs:
           git add output
           if git diff --staged --quiet; then
             echo "没有变化，无需提交"
-          else
-            git commit -m "chore: 更新源清单 $(date -u +%Y-%m-%dT%H:%MZ)"
-            git push
+            exit 0
           fi
+          git commit -m "chore: 更新源清单 $(date -u +%Y-%m-%dT%H:%MZ)"
+          # 远端可能已被其他提交推进，先 rebase 再重试推送
+          for i in 1 2 3 4 5; do
+            if git push; then
+              echo "推送成功（第 $i 次）"
+              exit 0
+            fi
+            echo "推送被拒，第 $i 次重试：同步远端后重新推送"
+            git pull --rebase --autostash origin main || true
+            sleep 3
+          done
+          echo "推送多次失败，放弃本次提交" >&2
+          exit 1
 
       - name: 写入运行摘要
         if: always()
