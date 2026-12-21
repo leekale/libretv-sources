@@ -4,16 +4,32 @@
   "exportedAt": "2026-12-21",
   "sources": [
     {
+      "name": "量子资源",
+      "url": "https://cj.lziapi.com/api.php/provide/vod"
+    },
+    {
+      "name": "暴风资源",
+      "url": "https://bfzyapi.com/api.php/provide/vod"
+    },
+    {
       "name": "最大资源",
       "url": "https://api.zuidapi.com/api.php/provide/vod"
     },
     {
-      "name": "155资源",
-      "url": "https://155api.com/api.php/provide/vod"
+      "name": "无尽资源",
+      "url": "https://api.wujinapi.net/api.php/provide/vod"
     },
     {
-      "name": "艾旦",
-      "url": "https://www.lovedan.net/api.php/provide/vod"
+      "name": "辣椒资源",
+      "url": "http://apilj.com/api.php/provide/vod"
+    },
+    {
+      "name": "鲨鱼资源",
+      "url": "https://shayuapi.com/api.php/provide/vod"
+    },
+    {
+      "name": "155资源",
+      "url": "https://155api.com/api.php/provide/vod"
     },
     {
       "name": "非凡资源",
@@ -28,20 +44,44 @@
       "url": "https://www.hongniuzy2.com/api.php/provide/vod"
     },
     {
+      "name": "极速资源",
+      "url": "https://jszyapi.com/api.php/provide/vod"
+    },
+    {
       "name": "豪华资源",
       "url": "https://hhzyapi.com/api.php/provide/vod"
+    },
+    {
+      "name": "虎牙资源",
+      "url": "https://www.huyaapi.com/api.php/provide/vod"
     },
     {
       "name": "金鹰",
       "url": "https://jyzyapi.com/api.php/provide/vod"
     },
     {
+      "name": "速播",
+      "url": "https://subocaiji.com/api.php/provide/vod"
+    },
+    {
       "name": "蕃茄资源",
       "url": "https://fqzy.me/api.php/provide/vod"
     },
     {
+      "name": "精品资源",
+      "url": "https://www.jingpinx.com/api.php/provide/vod"
+    },
+    {
+      "name": "电影天堂",
+      "url": "http://caiji.dyttzyapi.com/api.php/provide/vod"
+    },
+    {
       "name": "优质资源",
       "url": "https://api.yyzy-tv.vip/inc/apijson.php"
+    },
+    {
+      "name": "高清资源",
+      "url": "https://api.yzzy-api.com/inc/apijson.php"
     },
     {
       "name": "玉兔资源",
@@ -56,12 +96,24 @@
       "url": "https://360zy.com/api.php/provide/vod"
     },
     {
+      "name": "魔都资源",
+      "url": "https://caiji.moduapi.cc/api.php/provide/vod"
+    },
+    {
+      "name": "如意资源",
+      "url": "http://cj.rycjapi.com/api.php/provide/vod"
+    },
+    {
+      "name": "ikun",
+      "url": "https://ikunzyapi.com/api.php/provide/vod"
+    },
+    {
       "name": "U酷88",
       "url": "https://api.ukuapi88.com/api.php/provide/vod"
     },
     {
-      "name": "百度资源",
-      "url": "https://api.apibdzy.com/api.php/provide/vod"
+      "name": "蜜源",
+      "url": "https://iqiyizyapi.com/api.php/provide/vod"
     },
     {
       "name": "秒播资源",
@@ -72,6 +124,10 @@
       "url": "https://api.ddapi.cc/api.php/provide/vod"
     },
     {
+      "name": "乐播资源",
+      "url": "https://lbapi9.com/api.php/provide/vod"
+    },
+    {
       "name": "cms_bfzy2",
       "url": "https://bfzy2.tv/api.php/provide/vod"
     },
@@ -80,8 +136,24 @@
       "url": "https://lzizy8.com/api.php/provide/vod"
     },
     {
+      "name": "csp_xml_无尽",
+      "url": "https://api.wujinapi.me/api.php/provide/vod/?ac=list"
+    },
+    {
+      "name": "csp_xml_优质",
+      "url": "https://api.1080zyku.com/inc/api_mac10.php?ac=list"
+    },
+    {
       "name": "cms_wujin",
       "url": "https://api.wujinapi.com/api.php/provide/vod"
+    },
+    {
+      "name": "baofeng2",
+      "url": "https://app.bfzyapi.com/api.php/provide/vod"
+    },
+    {
+      "name": "wujincc",
+      "url": "https://api.wujinapi.cc/api.php/provide/vod"
     },
     {
       "name": "zuidame",
@@ -98,6 +170,10 @@
     {
       "name": "itv_07",
       "url": "https://api.changzhang.tv/api.php/provide/vod"
+    },
+    {
+      "name": "非凡资源",
+      "url": "http://ffzy1.tv/api.php/provide/vod"
     },
     {
       "name": "虎牙",
@@ -120,16 +196,44 @@
       "url": "http://www.jisuziyuan.com/api.php/provide/vod"
     },
     {
+      "name": "新浪资源",
+      "url": "http://api.xinlangapi.com/xinlangapi.php/provide/vod"
+    },
+    {
       "name": "csp_xml_光速",
       "url": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8"
+    },
+    {
+      "name": "csp_xml_新浪",
+      "url": "https://api.xinlangapi.com/xinlangapi.php/provide//vod"
     },
     {
       "name": "cms_subo",
       "url": "https://subocj.com/api.php/provide/vod"
     },
     {
+      "name": "cms_feifan2",
+      "url": "http://ffzy5.tv/api.php/provide/vod"
+    },
+    {
+      "name": "feifancj2",
+      "url": "https://cj.ffzyapi.com/api.php/provide/vod"
+    },
+    {
+      "name": "jinying",
+      "url": "https://jinyingzy.com/api.php/provide/vod"
+    },
+    {
       "name": "hongniu3",
       "url": "https://www.hongniuzy3.com/api.php/provide/vod"
+    },
+    {
+      "name": "电影天堂",
+      "url": "http://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/json/?ac=list"
+    },
+    {
+      "name": "天堂",
+      "url": "http://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/m3u8"
     },
     {
       "name": "itv_05",
@@ -150,6 +254,10 @@
     {
       "name": "itv_03",
       "url": "https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8"
+    },
+    {
+      "name": "csp_xml_ikun",
+      "url": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/at/json"
     }
   ],
   "liveSources": [
