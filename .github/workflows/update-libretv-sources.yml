@@ -1,0 +1,72 @@
+name: update-libretv-sources
+
+on:
+  schedule:
+    # UTC 19:00 == 北京时间次日 03:00，每天自动跑一次
+    - cron: '0 19 * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - 'config/inputs.json'
+      - 'scripts/build.mjs'
+      - '.github/workflows/update-libretv-sources.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-libretv-sources
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: 安装 Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: 生成点播 + 直播清单
+        run: node scripts/build.mjs
+
+      - name: 提交并推送（失败自动同步后重试）
+        run: |
+          set -u
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          commit() {
+            git add libretv-sources.json live/merged.m3u
+            if git diff --cached --quiet; then
+              echo "内容没有变化，跳过提交"
+              return 1
+            fi
+            git commit -m "chore: 更新源清单 $(date -u +%Y-%m-%dT%H:%MZ)"
+            return 0
+          }
+
+          commit || exit 0
+
+          for i in 1 2 3; do
+            if git push origin HEAD:main; then
+              echo "推送成功（第 $i 次尝试）"
+              exit 0
+            fi
+            echo "推送失败，同步远端后重试（第 $i 次）"
+            git rebase --abort 2>/dev/null || true
+            git fetch origin main
+            git reset --hard origin/main
+            node scripts/build.mjs
+            commit || exit 0
+            sleep 5
+          done
+
+          echo "连续推送失败，退出"
+          exit 1
