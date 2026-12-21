@@ -172,10 +172,6 @@
       "url": "https://api.changzhang.tv/api.php/provide/vod"
     },
     {
-      "name": "非凡资源",
-      "url": "http://ffzy1.tv/api.php/provide/vod"
-    },
-    {
       "name": "虎牙",
       "url": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8"
     },
