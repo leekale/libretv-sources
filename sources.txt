@@ -1,0 +1,14 @@
+# LibreTV 源清单候选（每行一个：# 开头为注释）
+#
+# 格式一：名称|接口地址
+# 格式二：接口地址（名称自动取域名）
+#
+# 接口须为 Apple CMS 采集接口，形如：
+#   https://example.com/api.php/provide/vod
+#
+# 填好后推到仓库，或在 Actions 里手动跑一次 update-sources，
+# 脚本会自动体检并把可用源写进 output/sources.json。
+#
+# 下面两行是格式示例，默认注释掉了，请替换成你自己的源：
+# 示例源|https://example.com/api.php/provide/vod
+# https://another-example.com/api.php/provide/vod
