@@ -1,7 +1,7 @@
 {
   "name": "LibreTV 源清单（自建自动更新）",
-  "version": "2026.12.21",
-  "exportedAt": "2026-12-21",
+  "version": "2026.12.22",
+  "exportedAt": "2026-12-22",
   "sources": [
     {
       "name": "量子资源",
@@ -170,6 +170,10 @@
     {
       "name": "itv_07",
       "url": "https://api.changzhang.tv/api.php/provide/vod"
+    },
+    {
+      "name": "非凡资源",
+      "url": "http://ffzy1.tv/api.php/provide/vod"
     },
     {
       "name": "虎牙",
