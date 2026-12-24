@@ -1,7 +1,7 @@
 {
   "name": "LibreTV 源清单（自建自动更新）",
-  "version": "2026.12.23",
-  "exportedAt": "2026-12-23",
+  "version": "2026.12.24",
+  "exportedAt": "2026-12-24",
   "sources": [
     {
       "name": "量子资源",
@@ -162,10 +162,6 @@
     {
       "name": "itv_09",
       "url": "https://dd.jzcbed.xyz/api.php/provide/vod"
-    },
-    {
-      "name": "itv_10",
-      "url": "https://hong.hgyx.vip/api.php/provide/vod"
     },
     {
       "name": "itv_07",
